@@ -1,1 +1,0 @@
-# Uses only Python standard-library modules. Tkinter must be available in your Python installation.
